@@ -1,0 +1,8 @@
+{
+  "name": "FairPrice Redesign Comparison",
+  "description": "Side-by-side UX, visual system, and feature comparison of the original FairPrice website, Enhanced V1 (Pantry Lane), and Enhanced Ver2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
